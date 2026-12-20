@@ -14,3 +14,10 @@
   box.addEventListener('click',function(e){if(e.target===box)close()});
   addEventListener('keydown',function(e){if(e.key==='Escape')close()});
 })();
+
+(function(){
+  var f=document.querySelector('.wa-f'); if(!f) return;
+  var h=document.querySelector('.hero .ctas');
+  function chk(){var lim=h?h.getBoundingClientRect().bottom+window.scrollY:400; f.classList.toggle('show', window.scrollY+80>lim);}
+  addEventListener('scroll',chk,{passive:true}); chk();
+})();
