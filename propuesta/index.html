@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Fresh Nails — Propuesta de servicios</title>
+<style>
+@font-face{font-family:'Cormorant Garamond';src:url(../assets/fonts/cormorant-garamond-latin-500-normal.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Cormorant Garamond';src:url(../assets/fonts/cormorant-garamond-latin-500-italic.woff2) format('woff2');font-weight:500;font-style:italic;font-display:swap}
+@font-face{font-family:'Jost';src:url(../assets/fonts/jost-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Jost';src:url(../assets/fonts/jost-latin-500-normal.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Pinyon Script';src:url(../assets/fonts/pinyon-script-latin-400-normal.woff2) format('woff2');font-display:swap}
+:root{--bg:#FBF6F0;--paper:#FFFFFF;--blush:#F4E7E1;--ink:#3A2A26;--soft:#7A6660;--gold:#C9A45C;--rose:#B07A68;--plum:#5A3F36;--line:#E8D5CE}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;margin:0;line-height:1.08}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.wrap{max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px}
+.script{font-family:'Pinyon Script',cursive;color:var(--gold);font-size:clamp(28px,3.4vw,38px);line-height:1}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:28px;padding-bottom:10px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{width:46px;color:var(--gold)}
+.logo b{font:500 23px 'Cormorant Garamond',serif;letter-spacing:.16em}
+header nav{display:flex;gap:22px;font-size:15px}
+header nav a{text-decoration:none;border-bottom:1px solid transparent}
+header nav a:hover{border-color:var(--gold)}
+.hero{padding-top:54px;padding-bottom:64px;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:end}
+.hero h1{font-size:clamp(44px,6.4vw,80px);margin:10px 0 22px}
+.hero h1 em{color:var(--rose)}
+.hero .lead{font-size:19px;color:var(--soft);max-width:44ch}
+.map{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px 24px}
+.map p{font-size:13px;color:var(--soft);margin-bottom:10px}
+.map ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.map li{display:flex;gap:12px;align-items:center;font-size:15.5px}
+.map li span{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font:500 15px 'Cormorant Garamond',serif;background:var(--blush);color:var(--plum);flex:none}
+.map li a{text-decoration:none}
+.map li a:hover{color:var(--rose)}
+section{scroll-margin-top:20px}
+.block{padding-top:72px;padding-bottom:72px}
+.band{background:var(--blush)}
+.head{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:end;margin-bottom:38px}
+.head .num{grid-row:span 2;font:500 clamp(64px,8vw,104px)/.8 'Cormorant Garamond',serif;color:var(--gold)}
+.head h2{font-size:clamp(34px,4.4vw,52px)}
+.head p{color:var(--soft);max-width:60ch}
+.tag{display:inline-block;font-size:13px;font-weight:500;padding:5px 12px;border-radius:999px;background:var(--plum);color:#fff;margin-bottom:10px}
+.tag.opt{background:transparent;color:var(--plum);border:1px solid var(--plum)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px 26px 24px}
+.card h3{font-size:27px;margin-bottom:10px;display:flex;align-items:center;gap:12px}
+.card h3 svg{width:26px;height:26px;flex:none;fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.card>p{color:var(--soft);margin-bottom:12px}
+.card ul{margin:0;padding:0;list-style:none}
+.card li{position:relative;padding:6px 0 6px 26px;border-top:1px solid #F1E4DE;font-size:15.5px}
+.card li:first-child{border-top:0}
+.card li::before{content:"";position:absolute;left:2px;top:15px;width:12px;height:7px;border-left:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold);transform:rotate(-45deg)}
+.note{margin-top:20px;font-size:14.5px;color:var(--soft);max-width:70ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px}
+.chips span{font-size:13.5px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg)}
+.combo{display:flex;flex-direction:column}
+.combo.star{border:1.5px solid var(--gold);box-shadow:0 18px 40px rgba(90,63,54,.10)}
+.combo .tag{align-self:flex-start}
+.combo .plus{font-size:14px;color:var(--rose);font-weight:500;margin:4px 0 8px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:s}
+.steps li{counter-increment:s;padding-top:18px;border-top:1px solid var(--gold)}
+.steps li::before{content:counter(s);display:block;font:500 40px/1 'Cormorant Garamond',serif;color:var(--gold);margin-bottom:10px}
+.steps b{display:block;font:500 23px/1.2 'Cormorant Garamond',serif;margin-bottom:6px}
+.steps p{font-size:15px;color:var(--soft)}
+.end{background:var(--plum);color:#F4E7E1;text-align:center}
+.end h2{font-size:clamp(36px,5vw,58px);color:#fff;margin:6px 0 16px}
+.end p{max-width:52ch;margin:0 auto 28px;color:#E9D6CC}
+.btn{display:inline-flex;align-items:center;gap:10px;font:500 16px Jost,sans-serif;text-decoration:none;padding:15px 28px;border-radius:999px;background:#F4E7E1;color:var(--plum)}
+.btn:hover{background:#fff}
+footer{background:var(--plum);color:#D9C3B8;font-size:13.5px;text-align:center;padding:0 24px 28px}
+@media (max-width:900px){
+ header nav{display:none}
+ .hero{grid-template-columns:1fr;gap:30px;padding-top:36px}
+ .grid,.grid.three{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr 1fr}
+ .block{padding-top:56px;padding-bottom:56px}
+}
+@media (max-width:520px){.steps{grid-template-columns:1fr}.head{grid-template-columns:1fr}.head .num{grid-row:auto}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <a class="logo" href="../"><svg viewBox="0 0 64 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M32 3c-6 9-6 22 0 33 6-11 6-24 0-33z"/><path d="M32 36c-3-10-11-19-21-22 0 11 9 20 21 22z"/><path d="M32 36c3-10 11-19 21-22 0 11-9 20-21 22z"/><path d="M32 36C26 30 14 27 3 28c6 6 17 9 29 8z"/><path d="M32 36c6-6 18-9 29-8-6 6-17 9-29 8z"/></svg><b>FRESH NAILS</b></a>
+  <nav aria-label="Secciones"><a href="#web">La web</a><a href="#local">Google Maps</a><a href="#opcionales">Opcionales</a><a href="#paquetes">Paquetes</a></nav>
+</header>
+
+<main>
+<section class="wrap hero">
+  <div>
+    <p class="script">Propuesta de servicios</p>
+    <h1>Tu salón, bien presentado <em>en internet</em></h1>
+    <p class="lead">Todo lo que podemos hacer para que Fresh Nails se vea profesional, aparezca en Google y reciba más citas. Empezamos por la web y lo demás lo añades cuando quieras.</p>
+  </div>
+  <div class="map">
+    <p>En esta propuesta</p>
+    <ol>
+      <li><span>1</span><a href="#web">La web profesional</a></li>
+      <li><span>2</span><a href="#local">Google Maps y presencia local</a></li>
+      <li><span>3</span><a href="#opcionales">Servicios mensuales opcionales</a></li>
+      <li><span>4</span><a href="#extras">Extras para el salón</a></li>
+      <li><span>5</span><a href="#paquetes">Paquetes</a></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block band" id="web">
+  <div class="wrap">
+    <div class="head"><span class="num">1</span><h2>La web profesional</h2><p>El diseño que elijas de las 12 propuestas, terminado y publicado, con todo lo necesario para que funcione bien desde el primer día.</p></div>
+    <div class="grid">
+      <article class="card"><span class="tag">Incluido</span><h3><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m3 16 5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.5"/></svg>Diseño y fotos</h3>
+        <ul><li>El diseño que elijas, adaptado al móvil, la tablet y el ordenador</li><li>Tus fotos retocadas: luz, color, recorte y sin logos de otros negocios</li><li>Fotos de apoyo para los servicios que aún no tienen foto propia</li><li>Servicios, precios, horario, dirección y botón de WhatsApp</li><li>Galería de trabajos con zoom</li></ul></article>
+      <article class="card"><span class="tag">Incluido</span><h3><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Que te encuentren en Google</h3>
+        <ul><li>Títulos y estructura ordenados (H1, H2, H3) para cada sección</li><li>Título y descripción de la página pensados para Google</li><li>Imagen de vista previa al compartir el enlace por WhatsApp o Instagram</li><li>Ficha de negocio para Google: dirección, horario, servicios y valoraciones</li><li>Alta en Google Search Console y Bing para que indexen la web</li><li>Contenido claro para que también te recomienden ChatGPT y otros asistentes</li></ul></article>
+      <article class="card"><span class="tag">Incluido</span><h3><svg viewBox="0 0 24 24"><path d="M4 18 5.5 14A8 8 0 1 1 9 18z"/><path d="M9 10h.01M12 10h.01M15 10h.01"/></svg>Asistente de preguntas frecuentes</h3>
+        <ul><li>Un pequeño chat en la web que responde al momento</li><li>Horario, precios, cómo llegar y qué servicios hacéis</li><li>Pasa a WhatsApp cuando la clienta quiere reservar</li></ul></article>
+      <article class="card"><span class="tag">Incluido</span><h3><svg viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4 3 7 7 9 4-2 7-5 7-9V6z"/><path d="m9 12 2 2 4-4"/></svg>Seguridad y aspectos legales</h3>
+        <ul><li>Conexión segura (candado HTTPS)</li><li>Protecciones básicas contra ataques y copias de la web</li><li>Aviso legal, política de privacidad y política de cookies</li><li>Aviso de cookies conforme a la normativa</li><li>Web rápida y ligera, también con datos móviles</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="local">
+  <div class="wrap">
+    <div class="head"><span class="num">2</span><h2>Google Maps y presencia local</h2><p>Cuando alguien busca «uñas cerca de mí» o «peluquería en Barcelona», lo primero que ve es el mapa. Ahí tienes que estar bien.</p></div>
+    <div class="grid">
+      <article class="card"><span class="tag">Configuración</span><h3><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Tu ficha de Google</h3>
+        <ul><li>Crear o recuperar la ficha de Fresh Nails en Google Maps</li><li>Categorías correctas, servicios con precios y descripción optimizada</li><li>Fotos del local y de tus trabajos, horario y enlace a la web y a WhatsApp</li><li>Organización para aparecer en búsquedas de tu zona</li></ul></article>
+      <article class="card"><span class="tag">Configuración</span><h3><svg viewBox="0 0 24 24"><path d="m12 3 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.4 6.8 19.2l1-5.9L3.5 9.2l5.9-.8z"/></svg>Reseñas y directorios</h3>
+        <ul><li>Código QR para el mostrador, para que tus clientas dejen su reseña</li><li>Modelos de respuesta a reseñas</li><li>Alta en Bing, Apple Maps y directorios de belleza</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="block band" id="opcionales">
+  <div class="wrap">
+    <div class="head"><span class="num">3</span><h2>Servicios mensuales opcionales</h2><p>No son necesarios para tener la web. Los activas cuando quieras y los puedes dejar cuando quieras.</p></div>
+    <div class="grid">
+      <article class="card"><span class="tag opt">Opcional</span><h3><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg>Mantenimiento de la web</h3>
+        <ul><li>Cambios de precios, fotos, textos y promociones</li><li>Copias de seguridad y revisión de seguridad</li><li>Informe mensual: visitas, de dónde vienen y cuántas te escriben</li></ul></article>
+      <article class="card"><span class="tag opt">Opcional</span><h3><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/><path d="M16.5 7.5h.01"/></svg>Redes sociales</h3>
+        <div class="chips"><span>Instagram</span><span>TikTok</span><span>Facebook</span></div>
+        <ul><li>Calendario de publicaciones y días recomendados</li><li>Diseño de publicaciones con tu imagen de marca</li><li>Edición de reels con los vídeos de tus trabajos</li></ul></article>
+      <article class="card"><span class="tag opt">Opcional</span><h3><svg viewBox="0 0 24 24"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15 9a4 4 0 0 1 0 6M18 6a8 8 0 0 1 0 12"/></svg>Campañas de publicidad</h3>
+        <div class="chips"><span>Google</span><span>Instagram</span><span>Facebook</span><span>TikTok</span><span>YouTube</span></div>
+        <ul><li>Configuración de las campañas y del público de tu zona</li><li>Seguimiento y ajustes cada mes para sacar más citas por cada euro</li><li>Informe de resultados</li></ul>
+        <p class="note">La inversión en anuncios se paga directamente a cada plataforma, y tú decides cuánto.</p></article>
+      <article class="card"><span class="tag opt">Opcional</span><h3><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg>Asistente personalizado en WhatsApp</h3>
+        <ul><li>Responde a tus clientas por WhatsApp, también fuera de horario</li><li>Informa de servicios y precios, y propone días y horas</li><li>Recordatorio automático de la cita para que no se olviden</li><li>Hecho a medida de cómo trabajas tú</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="extras">
+  <div class="wrap">
+    <div class="head"><span class="num">4</span><h2>Extras para el salón</h2><p>Pequeñas mejoras que se notan mucho en el día a día.</p></div>
+    <div class="grid three">
+      <article class="card"><h3><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Reservas online</h3><p>Tus clientas eligen servicio, día y hora desde la web, con calendario propio o conectado a Booksy o Fresha.</p></article>
+      <article class="card"><h3><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Dominio y correo propios</h3><p>Una dirección web con el nombre del salón y un correo profesional para Fresh Nails.</p></article>
+      <article class="card"><h3><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Catalán e inglés</h3><p>La web en otros idiomas, para clientas locales y para quien visita Barcelona.</p></article>
+      <article class="card"><h3><svg viewBox="0 0 24 24"><path d="M4 18 5.5 14A8 8 0 1 1 9 18z"/></svg>WhatsApp Business</h3><p>Catálogo de servicios, mensaje de bienvenida y de ausencia, respuestas rápidas y etiquetas para tus clientas.</p></article>
+      <article class="card"><h3><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8S10 3 7.5 4.5 9 8 12 8zM12 8s2-5 4.5-3.5S15 8 12 8z"/></svg>Tarjetas regalo y bonos</h3><p>Tarjetas regalo y bonos de varias sesiones que tus clientas pueden comprar o pedir desde la web.</p></article>
+      <article class="card"><h3><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>Sesión de fotos y vídeo</h3><p>Fotos y vídeos del local y de tus trabajos para la web, Google y las redes sociales.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="block band" id="paquetes">
+  <div class="wrap">
+    <div class="head"><span class="num">5</span><h2>Paquetes</h2><p>Tres formas de empezar. Cada paquete se puede ajustar a lo que necesites.</p></div>
+    <div class="grid three">
+      <article class="card combo"><span class="tag opt">Básico</span><h3>Presencia esencial</h3><p>Para estar bien presentada en internet desde ya.</p>
+        <ul><li>La web profesional completa</li><li>Ficha de Google Maps optimizada</li><li>QR de reseñas y directorios</li></ul></article>
+      <article class="card combo star"><span class="tag">Recomendado</span><h3>Salón conectado</h3><p class="plus">Todo lo del Básico, y además:</p>
+        <ul><li>Dominio y correo propios</li><li>Reservas online</li><li>WhatsApp Business configurado</li><li>Tres meses de mantenimiento</li></ul></article>
+      <article class="card combo"><span class="tag opt">Completo</span><h3>Crecimiento</h3><p class="plus">Todo lo del Recomendado, y además:</p>
+        <ul><li>Asistente personalizado en WhatsApp</li><li>Redes sociales o campañas de publicidad cada mes</li><li>Informe mensual de resultados</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="proceso">
+  <div class="wrap">
+    <div class="head" style="grid-template-columns:1fr"><h2>Cómo lo hacemos</h2></div>
+    <ol class="steps">
+      <li><b>Eliges el diseño</b><p>Miras las 12 propuestas y te quedas con la que más te guste.</p></li>
+      <li><b>Repasamos tus datos</b><p>Servicios, precios, horario y fotos. Lo ajustamos todo contigo.</p></li>
+      <li><b>Publicamos</b><p>La web en línea, dada de alta en Google y conectada a tu WhatsApp.</p></li>
+      <li><b>Crecemos</b><p>Si quieres, añadimos redes, publicidad o el asistente cuando lo necesites.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block end">
+  <div class="wrap">
+    <p class="script" style="color:#E7C98F">Siguiente paso</p>
+    <h2>Elige tu diseño favorito</h2>
+    <p>Cuéntame qué propuesta te gusta y qué servicios te interesan, y te preparo el presupuesto a tu medida.</p>
+    <a class="btn" href="../">Ver los 12 diseños</a>
+  </div>
+</section>
+</main>
+<footer>Fresh Nails, Calle de Galileu 109, Barcelona</footer>
+</body>
+</html>
