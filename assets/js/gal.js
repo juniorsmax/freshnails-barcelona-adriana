@@ -21,3 +21,16 @@
   function chk(){var lim=h?h.getBoundingClientRect().bottom+window.scrollY:400; f.classList.toggle('show', window.scrollY+80>lim);}
   addEventListener('scroll',chk,{passive:true}); chk();
 })();
+
+(function(){
+  document.querySelectorAll('[data-fade]').forEach(function(box){
+    var sl=box.querySelectorAll('.sl'), d=box.querySelectorAll('.dots button'), i=0, t=null;
+    var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function go(n){sl[i].classList.remove('on');d[i].classList.remove('on');i=(n+sl.length)%sl.length;sl[i].classList.add('on');d[i].classList.add('on');}
+    function play(){if(!still){stop();t=setInterval(function(){go(i+1)},6000);}}
+    function stop(){if(t)clearInterval(t);t=null;}
+    d.forEach(function(b,k){b.addEventListener('click',function(){go(k);play();});});
+    box.addEventListener('mouseenter',stop);box.addEventListener('mouseleave',play);
+    play();
+  });
+})();
