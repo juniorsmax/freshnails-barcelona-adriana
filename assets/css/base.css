@@ -247,3 +247,6 @@ p{margin:0}
  .gm-float .gmap{height:220px}.gm-float .gcard{position:static;transform:none;width:auto;margin-top:-30px;margin-left:12px;margin-right:12px}
  .belt .rv{width:280px}
 }
+
+.pcols h4{font:500 17px/1.3 var(--ff-b);color:var(--muted);margin:20px 0 4px}
+.pcols h3+h4{margin-top:0}
